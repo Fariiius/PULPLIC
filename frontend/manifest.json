@@ -1,0 +1,20 @@
+{
+  "name": "Cash Compass",
+  "short_name": "Cash Compass",
+  "description": "Egyptian financial advisor — banks, loans, EGX30 stocks",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0d1b2a",
+  "theme_color": "#5ec4a0",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/assets/logo.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "lang": "en",
+  "dir": "ltr"
+}

@@ -1,0 +1,87 @@
+{
+  "personal_loans": [
+    {
+      "bank": "NBE",
+      "name_en": "NBE Personal Loan",
+      "name_ar": "قرض شخصي - الأهلي",
+      "interest_rate": "19% - 24% APR",
+      "max_amount": "Up to EGP 3,000,000",
+      "tenure": "1 - 7 years",
+      "min_income": "EGP 3,000/month",
+      "processing_fee": "1% of loan amount",
+      "requirements": {"en": "National ID, salary certificate, 6 months bank statement", "ar": "بطاقة، شهادة راتب، كشف حساب 6 شهور"}
+    },
+    {
+      "bank": "CIB",
+      "name_en": "CIB Express Loan",
+      "name_ar": "قرض CIB Express",
+      "interest_rate": "18% - 22% APR",
+      "max_amount": "Up to EGP 2,000,000",
+      "tenure": "1 - 5 years",
+      "min_income": "EGP 5,000/month",
+      "processing_fee": "0.5% - 1%",
+      "requirements": {"en": "CIB account holder, salary transfer, clean credit history", "ar": "حساب CIB، تحويل راتب، تاريخ ائتماني نظيف"}
+    },
+    {
+      "bank": "QNB",
+      "name_en": "QNB Personal Finance",
+      "name_ar": "تمويل شخصي QNB",
+      "interest_rate": "17% - 23% APR",
+      "max_amount": "Up to EGP 5,000,000",
+      "tenure": "1 - 10 years",
+      "min_income": "EGP 4,000/month",
+      "processing_fee": "1%",
+      "requirements": {"en": "Salary certificate, employer letter, National ID", "ar": "شهادة راتب، خطاب جهة العمل، بطاقة"}
+    },
+    {
+      "bank": "Banque Misr",
+      "name_en": "BM Personal Loan",
+      "name_ar": "قرض شخصي - بنك مصر",
+      "interest_rate": "20% - 25% APR",
+      "max_amount": "Up to EGP 1,500,000",
+      "tenure": "1 - 5 years",
+      "min_income": "EGP 2,500/month",
+      "processing_fee": "1%",
+      "requirements": {"en": "National ID, salary proof, guarantor may be required", "ar": "بطاقة، إثبات راتب، ممكن يطلبوا ضامن"}
+    },
+    {
+      "bank": "ADIB",
+      "name_en": "ADIB Murabaha Personal Finance",
+      "name_ar": "تمويل مرابحة شخصي ADIB",
+      "interest_rate": "Sharia-compliant (profit rate 18-22%)",
+      "max_amount": "Up to EGP 2,000,000",
+      "tenure": "1 - 7 years",
+      "min_income": "EGP 4,000/month",
+      "processing_fee": "1%",
+      "requirements": {"en": "Sharia-compliant financing, salary certificate", "ar": "تمويل إسلامي، شهادة راتب"}
+    }
+  ],
+  "auto_loans": [
+    {
+      "bank": "CIB",
+      "interest_rate": "15% - 20% APR",
+      "max_financing": "Up to 80% of car value",
+      "tenure": "1 - 7 years"
+    },
+    {
+      "bank": "NBE",
+      "interest_rate": "16% - 22% APR",
+      "max_financing": "Up to 85% of car value",
+      "tenure": "1 - 7 years"
+    }
+  ],
+  "mortgage_loans": [
+    {
+      "bank": "CIB",
+      "interest_rate": "14% - 18% APR",
+      "max_financing": "Up to 80% of property value",
+      "tenure": "Up to 20 years"
+    },
+    {
+      "bank": "NBE",
+      "interest_rate": "15% - 19% APR",
+      "max_financing": "Up to 75% of property value",
+      "tenure": "Up to 25 years"
+    }
+  ]
+}

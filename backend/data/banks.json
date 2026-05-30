@@ -1,0 +1,545 @@
+{
+  "banks": [
+    {
+      "id": "nbe",
+      "name_en": "National Bank of Egypt (NBE)",
+      "name_ar": "البنك الأهلي المصري",
+      "website": "https://www.nbe.com.eg",
+      "phone": "19623",
+      "branches": "600+",
+      "category": "public",
+      "min_balance": "EGP 500",
+      "debit_card_fee": "EGP 0 - 200/year",
+      "account_opening": {
+        "en": "Visit any branch with National ID and initial deposit EGP 500+. NBE Mobile app available.",
+        "ar": "روح أي فرع بالبطاقة وإيداع 500+ جنيه. متاح من تطبيق NBE Mobile."
+      }
+    },
+    {
+      "id": "bm",
+      "name_en": "Banque Misr",
+      "name_ar": "بنك مصر",
+      "website": "https://www.banquemisr.com",
+      "phone": "19888",
+      "branches": "500+",
+      "category": "public",
+      "min_balance": "EGP 500",
+      "debit_card_fee": "EGP 0 - 200/year",
+      "account_opening": {
+        "en": "Branch visit with National ID. Youth accounts from EGP 100.",
+        "ar": "زيارة الفرع بالبطاقة. حسابات الشباب من 100 جنيه."
+      }
+    },
+    {
+      "id": "cib",
+      "name_en": "Commercial International Bank (CIB)",
+      "name_ar": "البنك التجاري الدولي",
+      "website": "https://www.cibeg.com",
+      "phone": "19666",
+      "branches": "200+",
+      "category": "commercial",
+      "min_balance": "EGP 1,000",
+      "debit_card_fee": "EGP 0 - 200/year",
+      "account_opening": {
+        "en": "Open via CIB Online or branch. Minimum EGP 1,000.",
+        "ar": "افتح من CIB Online أو الفرع. الحد الأدنى 1000 جنيه."
+      }
+    },
+    {
+      "id": "bdc",
+      "name_en": "Banque du Caire",
+      "name_ar": "بنك القاهرة",
+      "website": "https://www.bdc.com.eg",
+      "phone": "19969",
+      "branches": "250+",
+      "category": "commercial",
+      "min_balance": "EGP 500",
+      "debit_card_fee": "EGP 0 - 200/year",
+      "account_opening": {
+        "en": "Branch with National ID and proof of address. Minimum EGP 500.",
+        "ar": "الفرع بالبطاقة وإثبات عنوان. الحد الأدنى 500 جنieh."
+      }
+    },
+    {
+      "id": "alexbank",
+      "name_en": "Bank of Alexandria",
+      "name_ar": "بنك الإسكندرية",
+      "website": "https://www.alexbank.com",
+      "phone": "19033",
+      "branches": "180+",
+      "category": "commercial",
+      "min_balance": "EGP 1,000",
+      "debit_card_fee": "EGP 0 - 200/year",
+      "account_opening": {
+        "en": "Branch or AlexBank online. Minimum EGP 1,000 standard account.",
+        "ar": "الفرع أو أونلاين. الحد الأدنى 1000 جنieh للحساب العادي."
+      }
+    },
+    {
+      "id": "qnb",
+      "name_en": "QNB Alahli",
+      "name_ar": "بنك QNB الأهلي",
+      "website": "https://www.qnbalahli.com",
+      "phone": "19700",
+      "branches": "230+",
+      "category": "commercial",
+      "min_balance": "EGP 1,000",
+      "debit_card_fee": "EGP 0 - 200/year",
+      "account_opening": {
+        "en": "Branch or QNB Mobile. Minimum EGP 1,000.",
+        "ar": "الفرع أو QNB Mobile. الحد الأدنى 1000 جنieh."
+      }
+    },
+    {
+      "id": "aaib",
+      "name_en": "Arab African International Bank (AAIB)",
+      "name_ar": "البنك العربي الأفريقي الدولي",
+      "website": "https://www.aaib.com",
+      "phone": "19951",
+      "branches": "80+",
+      "category": "commercial",
+      "min_balance": "EGP 5,000",
+      "debit_card_fee": "EGP 0 - 200/year",
+      "account_opening": {
+        "en": "Premium focus. Minimum EGP 5,000 at branch or online.",
+        "ar": "خدمات مميزة. الحد الأدنى 5000 جنieh."
+      }
+    },
+    {
+      "id": "hsbc",
+      "name_en": "HSBC Bank Egypt",
+      "name_ar": "HSBC مصر",
+      "website": "https://www.hsbc.com.eg",
+      "phone": "19007",
+      "branches": "60+",
+      "category": "commercial",
+      "min_balance": "EGP 10,000",
+      "debit_card_fee": "EGP 200 - 500/year",
+      "account_opening": {
+        "en": "Branch with ID and income proof. Premier from EGP 10,000.",
+        "ar": "الفرع بالبطاقة وإثبات دخل. Premier من 10000 جنieh."
+      }
+    },
+    {
+      "id": "adib",
+      "name_en": "Abu Dhabi Islamic Bank Egypt (ADIB)",
+      "name_ar": "مصرف أبوظبي الإسلامي - مصر",
+      "website": "https://www.adib.eg",
+      "phone": "19951",
+      "branches": "70+",
+      "category": "islamic",
+      "min_balance": "EGP 1,000",
+      "debit_card_fee": "EGP 0 - 200/year",
+      "account_opening": {
+        "en": "Sharia-compliant. Branch with National ID. Profit-sharing, no interest.",
+        "ar": "متوافق مع الشريعة. الفرع بالبطاقة. مشاركة أرباح بدون فوائد."
+      }
+    },
+    {
+      "id": "fab",
+      "name_en": "First Abu Dhabi Bank Egypt (FAB)",
+      "name_ar": "بنك أبوظبي الأول - مصر",
+      "website": "https://www.bankfab.com.eg",
+      "phone": "19951",
+      "branches": "50+",
+      "category": "commercial",
+      "min_balance": "EGP 2,500",
+      "debit_card_fee": "EGP 0 - 200/year",
+      "account_opening": {
+        "en": "Branch or digital onboarding. Minimum EGP 2,500.",
+        "ar": "الفرع أو التسجيل الرقمي. الحد الأدنى 2500 جنieh."
+      }
+    },
+    {
+      "id": "hdb",
+      "name_en": "Housing & Development Bank (HDB)",
+      "name_ar": "بنك التعمير والإسكان",
+      "website": "https://www.hdb-egy.com",
+      "phone": "19951",
+      "branches": "100+",
+      "category": "specialist",
+      "min_balance": "EGP 1,000",
+      "debit_card_fee": "EGP 0 - 200/year",
+      "account_opening": {
+        "en": "Specializes in mortgage and housing finance. Branch with National ID.",
+        "ar": "متخصص في التمويل العقاري والإسكان. الفرع بالبطاقة."
+      }
+    },
+    {
+      "id": "ebank",
+      "name_en": "Export Development Bank of Egypt",
+      "name_ar": "البنك المصري لتنمية الصادرات",
+      "website": "https://www.ebank.com.eg",
+      "phone": "19951",
+      "branches": "40+",
+      "category": "specialist",
+      "min_balance": "EGP 2,500",
+      "debit_card_fee": "EGP 0 - 200/year",
+      "account_opening": {
+        "en": "Focus on export and SME finance. Branch application required.",
+        "ar": "تركيز على الصادرات والمشروعات الصغيرة. التقديم من الفرع."
+      }
+    },
+    {
+      "id": "cana",
+      "name_en": "Suez Canal Bank",
+      "name_ar": "بنك قناة السويس",
+      "website": "https://www.scb.com.eg",
+      "phone": "19951",
+      "branches": "35+",
+      "category": "commercial",
+      "min_balance": "EGP 1,000",
+      "debit_card_fee": "EGP 0 - 200/year",
+      "account_opening": {
+        "en": "Branch with National ID. Minimum EGP 1,000.",
+        "ar": "الفرع بالبطاقة. الحد الأدنى 1000 جنieh."
+      }
+    },
+    {
+      "id": "cae",
+      "name_en": "Credit Agricole Egypt",
+      "name_ar": "كريدي agricole مصر",
+      "website": "https://www.ca-egypt.com",
+      "phone": "19951",
+      "branches": "90+",
+      "category": "commercial",
+      "min_balance": "EGP 1,000",
+      "debit_card_fee": "EGP 0 - 200/year",
+      "account_opening": {
+        "en": "Branch or CA Online. Minimum EGP 1,000.",
+        "ar": "الفرع أو CA Online. الحد الأدنى 1000 جنieh."
+      }
+    },
+    {
+      "id": "egbank",
+      "name_en": "Egyptian Gulf Bank (EGBANK)",
+      "name_ar": "البنك المصري الخليجي",
+      "website": "https://www.egbank.com",
+      "phone": "19951",
+      "branches": "25+",
+      "category": "commercial",
+      "min_balance": "EGP 1,000",
+      "debit_card_fee": "EGP 0 - 200/year",
+      "account_opening": {
+        "en": "Branch with National ID. Digital banking available.",
+        "ar": "الفرع بالبطاقة. خدمات رقمية متاحة."
+      }
+    },
+    {
+      "id": "enbd",
+      "name_en": "Emirates NBD Egypt",
+      "name_ar": "Emirates NBD مصر",
+      "website": "https://www.emiratesnbd.com.eg",
+      "phone": "19951",
+      "branches": "20+",
+      "category": "commercial",
+      "min_balance": "EGP 5,000",
+      "debit_card_fee": "EGP 0 - 200/year",
+      "account_opening": {
+        "en": "Branch with ID and income proof. Minimum EGP 5,000.",
+        "ar": "الفرع بالبطاقة وإثبات دخل. الحد الأدنى 5000 جنieh."
+      }
+    },
+    {
+      "id": "mashreq",
+      "name_en": "Mashreq Bank Egypt",
+      "name_ar": "Mashreq Bank",
+      "website": "https://www.mashreq.com/egypt",
+      "phone": "19951",
+      "branches": "15+",
+      "category": "commercial",
+      "min_balance": "EGP 5,000",
+      "debit_card_fee": "EGP 0 - 200/year",
+      "account_opening": {
+        "en": "Branch application. Premium banking services.",
+        "ar": "التقديم من الفرع. خدمات مصرفية مميزة."
+      }
+    },
+    {
+      "id": "mid",
+      "name_en": "MIDBank",
+      "name_ar": "MIDBank",
+      "website": "https://www.midbank.com.eg",
+      "phone": "19951",
+      "branches": "30+",
+      "category": "commercial",
+      "min_balance": "EGP 1,000",
+      "debit_card_fee": "EGP 0 - 200/year",
+      "account_opening": {
+        "en": "Branch with National ID. Minimum EGP 1,000.",
+        "ar": "الفرع بالبطاقة. الحد الأدنى 1000 جنieh."
+      }
+    },
+    {
+      "id": "nbk",
+      "name_en": "National Bank of Kuwait - Egypt (NBK)",
+      "name_ar": "بنك الكويت الوطني - مصر",
+      "website": "https://www.nbk.com/egypt",
+      "phone": "19951",
+      "branches": "20+",
+      "category": "commercial",
+      "min_balance": "EGP 5,000",
+      "debit_card_fee": "EGP 0 - 200/year",
+      "account_opening": {
+        "en": "Branch with National ID and salary certificate.",
+        "ar": "الفرع بالبطاقة وشهادة راتب."
+      }
+    },
+    {
+      "id": "saib",
+      "name_en": "Societe Arabe Internationale de Banque (SAIB)",
+      "name_ar": "SAIB Bank",
+      "website": "https://www.saib.com.eg",
+      "phone": "19951",
+      "branches": "25+",
+      "category": "commercial",
+      "min_balance": "EGP 1,000",
+      "debit_card_fee": "EGP 0 - 200/year",
+      "account_opening": {
+        "en": "Branch with National ID. Minimum EGP 1,000.",
+        "ar": "الفرع بالبطاقة. الحد الأدنى 1000 جنieh."
+      }
+    },
+    {
+      "id": "scb",
+      "name_en": "Standard Chartered Bank Egypt",
+      "name_ar": "Standard Chartered",
+      "website": "https://www.sc.com/eg",
+      "phone": "19951",
+      "branches": "10+",
+      "category": "commercial",
+      "min_balance": "EGP 10,000",
+      "debit_card_fee": "EGP 300 - 600/year",
+      "account_opening": {
+        "en": "Branch with ID and income proof. International banking focus.",
+        "ar": "الفرع بالبطاقة وإثبات دخل. تركيز على الخدمات الدولية."
+      }
+    },
+    {
+      "id": "ub",
+      "name_en": "The United Bank",
+      "name_ar": "المصرف المتحد",
+      "website": "https://www.theubeg.com",
+      "phone": "19951",
+      "branches": "15+",
+      "category": "commercial",
+      "min_balance": "EGP 1,000",
+      "debit_card_fee": "EGP 0 - 200/year",
+      "account_opening": {
+        "en": "Branch with National ID. Minimum EGP 1,000.",
+        "ar": "الفرع بالبطاقة. الحد الأدنى 1000 جنieh."
+      }
+    },
+    {
+      "id": "adcb",
+      "name_en": "Abu Dhabi Commercial Bank Egypt (ADCB)",
+      "name_ar": "Abu Dhabi Commercial Bank",
+      "website": "https://www.adcb.com.eg",
+      "phone": "19951",
+      "branches": "15+",
+      "category": "commercial",
+      "min_balance": "EGP 5,000",
+      "debit_card_fee": "EGP 0 - 200/year",
+      "account_opening": {
+        "en": "Branch application with National ID and income proof.",
+        "ar": "التقديم من الفرع بالبطاقة وإثبات دخل."
+      }
+    },
+    {
+      "id": "abk",
+      "name_en": "Al Ahli Bank of Kuwait - Egypt (ABK)",
+      "name_ar": "البنك الأهلي الكويتي - مصر",
+      "website": "https://www.abkegypt.com",
+      "phone": "19951",
+      "branches": "20+",
+      "category": "commercial",
+      "min_balance": "EGP 5,000",
+      "debit_card_fee": "EGP 0 - 200/year",
+      "account_opening": {
+        "en": "Branch with National ID. Minimum EGP 5,000.",
+        "ar": "الفرع بالبطاقة. الحد الأدنى 5000 جنieh."
+      }
+    },
+    {
+      "id": "abc",
+      "name_en": "Arab Banking Corporation Egypt (ABC)",
+      "name_ar": "Arab Banking Corporation",
+      "website": "https://www.bank-abc.com/egypt",
+      "phone": "19951",
+      "branches": "10+",
+      "category": "commercial",
+      "min_balance": "EGP 1,000",
+      "debit_card_fee": "EGP 0 - 200/year",
+      "account_opening": {
+        "en": "Corporate and retail banking. Branch application.",
+        "ar": "خدمات شركات وأفراد. التقديم من الفرع."
+      }
+    },
+    {
+      "id": "aib",
+      "name_en": "Arab International Bank",
+      "name_ar": "المصرف العربي الدولي",
+      "website": "https://www.arab-internationalbank.com",
+      "phone": "19951",
+      "branches": "10+",
+      "category": "commercial",
+      "min_balance": "EGP 1,000",
+      "debit_card_fee": "EGP 0 - 200/year",
+      "account_opening": {
+        "en": "Branch with National ID.",
+        "ar": "الفرع بالبطاقة."
+      }
+    },
+    {
+      "id": "arab",
+      "name_en": "Arab Bank PLC Egypt",
+      "name_ar": "Arab Bank",
+      "website": "https://www.arabbank.com.eg",
+      "phone": "19951",
+      "branches": "10+",
+      "category": "commercial",
+      "min_balance": "EGP 5,000",
+      "debit_card_fee": "EGP 0 - 200/year",
+      "account_opening": {
+        "en": "Branch with National ID and documentation.",
+        "ar": "الفرع بالبطاقة والمستندات المطلوبة."
+      }
+    },
+    {
+      "id": "awb",
+      "name_en": "Attijariwafa Bank Egypt",
+      "name_ar": "Attijariwafa Bank",
+      "website": "https://www.attijariwafabank.com.eg",
+      "phone": "19951",
+      "branches": "15+",
+      "category": "commercial",
+      "min_balance": "EGP 1,000",
+      "debit_card_fee": "EGP 0 - 200/year",
+      "account_opening": {
+        "en": "Branch or online. Minimum EGP 1,000.",
+        "ar": "الفرع أو أونلاين. الحد الأدنى 1000 جنieh."
+      }
+    },
+    {
+      "id": "bnxt",
+      "name_en": "Bank NXT",
+      "name_ar": "Bank NXT",
+      "website": "https://www.banknxt.com",
+      "phone": "19951",
+      "branches": "5+",
+      "category": "commercial",
+      "min_balance": "EGP 500",
+      "debit_card_fee": "EGP 0 - 200/year",
+      "account_opening": {
+        "en": "Digital-first bank. Open account via mobile app with National ID.",
+        "ar": "بنك رقمي. افتح حساب من التطبيق بالبطاقة."
+      }
+    },
+    {
+      "id": "citi",
+      "name_en": "Citibank Egypt",
+      "name_ar": "Citibank مصر",
+      "website": "https://www.citibank.com.eg",
+      "phone": "19951",
+      "branches": "5+",
+      "category": "commercial",
+      "min_balance": "EGP 25,000",
+      "debit_card_fee": "EGP 500+/year",
+      "account_opening": {
+        "en": "Premium and corporate focus. Minimum EGP 25,000.",
+        "ar": "تركيز على العملاء المميزين والشركات. الحد الأدنى 25000 جنieh."
+      }
+    },
+    {
+      "id": "ealb",
+      "name_en": "Egyptian Arab Land Bank",
+      "name_ar": "البنك العقاري المصري العربي",
+      "website": "https://www.ealb.com.eg",
+      "phone": "19951",
+      "branches": "80+",
+      "category": "specialist",
+      "min_balance": "EGP 500",
+      "debit_card_fee": "EGP 0 - 200/year",
+      "account_opening": {
+        "en": "Specializes in real estate and land finance. Branch with National ID.",
+        "ar": "متخصص في التمويل العقاري. الفرع بالبطاقة."
+      }
+    },
+    {
+      "id": "baraka",
+      "name_en": "Al Baraka Bank Egypt",
+      "name_ar": "بنك البركة مصر",
+      "website": "https://www.albaraka.com.eg",
+      "phone": "19951",
+      "branches": "30+",
+      "category": "islamic",
+      "min_balance": "EGP 1,000",
+      "debit_card_fee": "EGP 0 - 200/year",
+      "account_opening": {
+        "en": "Sharia-compliant banking. Branch with National ID.",
+        "ar": "مصرف إسلامي. الفرع بالبطاقة."
+      }
+    },
+    {
+      "id": "faisal",
+      "name_en": "Faisal Islamic Bank of Egypt",
+      "name_ar": "بنك فيصل الإسلامي المصري",
+      "website": "https://www.faisalbank.com.eg",
+      "phone": "19951",
+      "branches": "40+",
+      "category": "islamic",
+      "min_balance": "EGP 1,000",
+      "debit_card_fee": "EGP 0 - 200/year",
+      "account_opening": {
+        "en": "Sharia-compliant. Branch with National ID. No interest products.",
+        "ar": "متوافق مع الشريعة. الفرع بالبطاقة. بدون فوائد."
+      }
+    },
+    {
+      "id": "kfh",
+      "name_en": "Kuwait Finance House - Egypt",
+      "name_ar": "Kuwait Finance House",
+      "website": "https://www.kfh.com.eg",
+      "phone": "19951",
+      "branches": "15+",
+      "category": "islamic",
+      "min_balance": "EGP 1,000",
+      "debit_card_fee": "EGP 0 - 200/year",
+      "account_opening": {
+        "en": "Islamic finance. Branch with National ID.",
+        "ar": "تمويل إسلامي. الفرع بالبطاقة."
+      }
+    },
+    {
+      "id": "agbank",
+      "name_en": "Agricultural Bank of Egypt",
+      "name_ar": "البنك الزراعي المصري",
+      "website": "https://www.agbank.com.eg",
+      "phone": "19951",
+      "branches": "100+",
+      "category": "specialist",
+      "min_balance": "EGP 100",
+      "debit_card_fee": "EGP 0 - 200/year",
+      "account_opening": {
+        "en": "Agricultural and rural finance focus. Branch with National ID.",
+        "ar": "تركيز على التمويل الزراعي. الفرع بالبطاقة."
+      }
+    },
+    {
+      "id": "idb",
+      "name_en": "Industrial Development Bank",
+      "name_ar": "بنك تنمية الصناعة",
+      "website": "https://www.idb.com.eg",
+      "phone": "19951",
+      "branches": "20+",
+      "category": "specialist",
+      "min_balance": "EGP 1,000",
+      "debit_card_fee": "EGP 0 - 200/year",
+      "account_opening": {
+        "en": "Industrial and SME finance. Branch application.",
+        "ar": "تمويل صناعي ومشروعات صغيرة. التقديم من الفرع."
+      }
+    }
+  ],
+  "total": 36
+}

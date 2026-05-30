@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#5ec4a0" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="Cash Compass" />
+  <title>Cash Compass — Your Financial Advisor</title>
+  <link rel="icon" href="/assets/logo.png" type="image/png" />
+  <link rel="apple-touch-icon" href="/assets/logo.png" />
+  <link rel="manifest" href="/manifest.json" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Cairo:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+  <div class="mobile-topbar">
+    <img src="/assets/logo.png" alt="" class="mobile-logo" />
+    <span class="mobile-title">Cash Compass</span>
+    <div class="lang-toggle mobile-lang">
+      <button class="lang-btn active" data-lang="en">EN</button>
+      <button class="lang-btn" data-lang="ar">عربي</button>
+    </div>
+  </div>
+
+  <div class="app">
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <div class="sidebar-header">
+        <img src="/assets/logo.png" alt="Cash Compass" class="logo" />
+        <div class="brand">
+          <h1>Cash Compass</h1>
+          <span class="tagline">Financial Advisor</span>
+        </div>
+      </div>
+
+      <nav class="sidebar-nav">
+        <button class="nav-btn active" data-section="chat">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+          <span data-i18n="nav_chat">Chat Advisor</span>
+        </button>
+        <button class="nav-btn" data-section="stocks">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="22 7 13.5 15.5 8.5 10.5 2 17"/><polyline points="16 7 22 7 22 13"/></svg>
+          <span data-i18n="nav_stocks">Live Stocks</span>
+        </button>
+        <button class="nav-btn" data-section="banks">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M12 7V3M6 7l6-4 6 4"/></svg>
+          <span data-i18n="nav_banks">Banks & Rates</span>
+        </button>
+      </nav>
+
+      <div class="sidebar-footer">
+        <div class="lang-toggle">
+          <button class="lang-btn active" data-lang="en">EN</button>
+          <button class="lang-btn" data-lang="ar">عربي</button>
+        </div>
+        <p class="disclaimer" data-i18n="disclaimer">Not financial advice. Always verify with your bank.</p>
+      </div>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main">
+      <!-- Chat Section -->
+      <section id="section-chat" class="section active">
+        <header class="section-header">
+          <div>
+            <h2 data-i18n="chat_title">Ask Cash Compass</h2>
+            <p data-i18n="chat_subtitle">Your AI financial advisor for Egypt — banks, loans, cards & stocks</p>
+          </div>
+          <div class="status-badge">
+            <span class="pulse"></span>
+            <span data-i18n="online">Online</span>
+          </div>
+        </header>
+
+        <div class="quick-actions">
+          <button class="quick-btn" data-prompt="What are the best credit cards in Egypt?">
+            💳 <span data-i18n="qa_cards">Credit Cards</span>
+          </button>
+          <button class="quick-btn" data-prompt="Show me CD interest rates">
+            📈 <span data-i18n="qa_cds">CD Rates</span>
+          </button>
+          <button class="quick-btn" data-prompt="EGX stock market overview">
+            📊 <span data-i18n="qa_stocks">Stock Market</span>
+          </button>
+          <button class="quick-btn" data-prompt="How do I open a bank account?">
+            🏦 <span data-i18n="qa_banks">Open Account</span>
+          </button>
+          <button class="quick-btn" data-prompt="Debit vs credit card which is better?">
+            🔄 <span data-i18n="qa_debit">Debit vs Credit</span>
+          </button>
+          <button class="quick-btn" data-prompt="Recommend best loan for me">
+            💰 <span data-i18n="qa_loans">Loans</span>
+          </button>
+        </div>
+
+        <div class="chat-container">
+          <div id="chat-messages" class="chat-messages">
+            <div class="message bot">
+              <img src="/assets/logo.png" alt="" class="msg-avatar" />
+              <div class="msg-bubble" id="welcome-msg"></div>
+            </div>
+          </div>
+
+          <div class="chat-input-area">
+            <div class="input-wrapper">
+              <textarea
+                id="chat-input"
+                rows="1"
+                placeholder="Ask about banks, loans, cards, or stocks..."
+                data-i18n-placeholder="input_placeholder"
+              ></textarea>
+              <button id="send-btn" class="send-btn" aria-label="Send">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Stocks Section -->
+      <section id="section-stocks" class="section">
+        <header class="section-header stocks-header">
+          <div>
+            <h2 data-i18n="stocks_title">EGX30 Live Market</h2>
+            <p data-i18n="stocks_subtitle">All 30 EGX30 stocks — live prices & predictions</p>
+          </div>
+          <div class="stocks-header-actions">
+            <span class="egx30-badge">EGX30 · 30</span>
+            <button id="refresh-stocks" class="refresh-btn">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="23 4 23 10 17 10"/><path d="M20.49 15a9 9 0 1 1-2.12-9.36L23 10"/></svg>
+              <span data-i18n="refresh">Refresh</span>
+            </button>
+          </div>
+        </header>
+        <div id="stocks-grid" class="stocks-grid">
+          <div class="loading-skeleton" data-i18n="loading">Loading market data...</div>
+        </div>
+      </section>
+
+      <!-- Banks Section -->
+      <section id="section-banks" class="section">
+        <header class="section-header">
+          <div>
+            <h2 data-i18n="banks_title">Egyptian Banking</h2>
+            <p data-i18n="banks_subtitle">Compare rates across all major banks</p>
+          </div>
+        </header>
+        <div class="banks-tabs">
+          <button class="tab-btn active" data-tab="banks-list" data-i18n="tab_banks">Banks</button>
+          <button class="tab-btn" data-tab="cards-list" data-i18n="tab_cards">Credit Cards</button>
+          <button class="tab-btn" data-tab="loans-list" data-i18n="tab_loans">Loans</button>
+          <button class="tab-btn" data-tab="cds-list" data-i18n="tab_cds">CDs & Savings</button>
+        </div>
+        <div id="banks-content" class="banks-content">
+          <div class="loading-skeleton" data-i18n="loading">Loading...</div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="/js/app.js"></script>
+</body>
+</html>

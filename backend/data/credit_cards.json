@@ -1,0 +1,85 @@
+{
+  "credit_cards": [
+    {
+      "bank": "CIB",
+      "name_en": "CIB Visa Platinum",
+      "name_ar": "CIB فيزا بلاتينيوم",
+      "annual_fee": "EGP 1,500",
+      "interest_rate": "2.5% monthly (~30% APR)",
+      "cashback": "Up to 2% on dining & travel",
+      "min_income": "EGP 15,000/month",
+      "credit_limit": "Up to 10x monthly salary",
+      "best_for": {"en": "Frequent travelers and high spenders", "ar": "اللي بيسافروا كتير وبيصرفوا مبالغ كبيرة"}
+    },
+    {
+      "bank": "CIB",
+      "name_en": "CIB Mastercard Classic",
+      "name_ar": "CIB ماستركارد كلاسيك",
+      "annual_fee": "EGP 500",
+      "interest_rate": "2.5% monthly (~30% APR)",
+      "cashback": "0.5% on all purchases",
+      "min_income": "EGP 5,000/month",
+      "credit_limit": "Up to 5x monthly salary",
+      "best_for": {"en": "First-time credit card users", "ar": "أول مرة تاخد كريديت كارد"}
+    },
+    {
+      "bank": "NBE",
+      "name_en": "NBE Visa Gold",
+      "name_ar": "الأهلي فيزا جولد",
+      "annual_fee": "EGP 800",
+      "interest_rate": "2.3% monthly (~27.6% APR)",
+      "cashback": "Points program - 1 point per EGP 10",
+      "min_income": "EGP 8,000/month",
+      "credit_limit": "Up to 8x monthly salary",
+      "best_for": {"en": "NBE account holders wanting rewards", "ar": "عملاء الأهلي اللي عايزين نقاط مكافآت"}
+    },
+    {
+      "bank": "QNB",
+      "name_en": "QNB Visa Infinite",
+      "name_ar": "QNB فيزا إنفinit",
+      "annual_fee": "EGP 3,000",
+      "interest_rate": "2.4% monthly (~28.8% APR)",
+      "cashback": "Airport lounge access + 3% travel cashback",
+      "min_income": "EGP 25,000/month",
+      "credit_limit": "Up to 15x monthly salary",
+      "best_for": {"en": "Premium customers and business travelers", "ar": "العملاء المميزين والمسافرين للشغل"}
+    },
+    {
+      "bank": "Banque Misr",
+      "name_en": "BM Youth Credit Card",
+      "name_ar": "كارت الشباب - بنك مصر",
+      "annual_fee": "EGP 200",
+      "interest_rate": "2.2% monthly (~26.4% APR)",
+      "cashback": "Discounts at partner merchants",
+      "min_income": "EGP 3,000/month",
+      "credit_limit": "Up to EGP 10,000",
+      "best_for": {"en": "Students and young professionals", "ar": "الطلاب والشباب في أول شغل"}
+    },
+    {
+      "bank": "HSBC",
+      "name_en": "HSBC Cashback Credit Card",
+      "name_ar": "HSBC كاش باك",
+      "annual_fee": "EGP 1,200",
+      "interest_rate": "2.5% monthly (~30% APR)",
+      "cashback": "5% on groceries, 2% on fuel",
+      "min_income": "EGP 12,000/month",
+      "credit_limit": "Up to 12x monthly salary",
+      "best_for": {"en": "Daily spending with cashback focus", "ar": "المصاريف اليومية وعايز كاش باك"}
+    },
+    {
+      "bank": "ADIB",
+      "name_en": "ADIB Cashback Card",
+      "name_ar": "كارت ADIB كاش باك",
+      "annual_fee": "EGP 600",
+      "interest_rate": "Sharia-compliant (no interest)",
+      "cashback": "1.5% cashback on all purchases",
+      "min_income": "EGP 6,000/month",
+      "credit_limit": "Up to 6x monthly salary",
+      "best_for": {"en": "Islamic banking preference", "ar": "لو عايز بنك إسلامي بدون فوائد"}
+    }
+  ],
+  "debit_vs_credit": {
+    "en": "**Debit Card**: Uses your own money directly from your account. No debt, no interest. Best for daily spending and budget control.\n\n**Credit Card**: Borrows from the bank. Pay back within grace period (usually 25-55 days) to avoid interest (~27-30% APR in Egypt). Best for building credit history, online purchases protection, and rewards.\n\n**Recommendation**: Use debit for everyday expenses. Use credit only if you can pay the full balance monthly.",
+    "ar": "**كارت Debit (مدين)**: بيسحب فلوسك من حسابك مباشرة. مفيش ديون ولا فوائد. أحسن للمصاريف اليومية والتحكم في الميزانية.\n\n**كارت Credit (ائتمان)**: بتستلف من البنك. لازم تسدد كامل الرصيد في فترة السماح (25-55 يوم) عشان متدفعش فوائد (~27-30% سنوياً في مصر). أحسن لبناء تاريخ ائتماني، حماية الشراء أونلاين، والمكافآت.\n\n**نصيحتي**: استخدم Debit للمصاريف اليومية. Credit بس لو هتقدر تسدد كامل كل شهر."
+  }
+}
